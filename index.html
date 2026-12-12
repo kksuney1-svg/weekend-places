@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f7fc">
+  <meta name="description" content="서울, 부산, 강릉, 제주에서 이번 주말에 갈 만한 곳을 찾아보세요.">
+  <title>주말 어디갈까</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/places-local.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header page-width">
+    <a class="wordmark" href="#top">
+      <span class="compass" aria-hidden="true"></span>
+      주말 어디갈까
+    </a>
+    <nav aria-label="주요 메뉴">
+      <a class="header-link" href="#places">추천 장소 <span aria-hidden="true">↘</span></a>
+    </nav>
+  </header>
+
+  <main class="page-width">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="assets/gyeongpo.jpg" alt="" fetchpriority="high">
+      <div class="hero-content">
+        <h1 id="hero-title">이번 주말, <span>어디 갈지 고민될 때</span></h1>
+        <a class="hero-link" href="#regions">지역 골라보기 <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="hero-location"><span class="pin" aria-hidden="true"></span>강릉 · 경포해변</p>
+    </section>
+
+    <section class="region-picker" id="regions" aria-labelledby="region-title">
+      <h2 id="region-title">지역 둘러보기</h2>
+      <div class="region-buttons" id="region-buttons" role="group" aria-labelledby="region-title"></div>
+    </section>
+
+    <section class="recommendations" id="places" aria-labelledby="places-title">
+      <div class="results-heading" aria-live="polite" aria-atomic="true">
+        <h2 id="places-title">가볼 만한 곳</h2>
+        <span class="result-count" id="place-count"></span>
+      </div>
+      <div class="place-grid" id="place-grid"></div>
+      <p class="empty-state" id="place-status" role="status" hidden></p>
+      <noscript><p class="empty-state">여행지 카드를 보려면 브라우저에서 JavaScript를 켜 주세요.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer page-width">
+    <details class="credits">
+      <summary>사진 출처</summary>
+      <ul id="photo-credits"></ul>
+      <p>사진은 화면에 맞게 크기와 표시 범위를 조정했습니다.</p>
+    </details>
+    <a class="back-to-top" href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <template id="place-template">
+    <article class="place-card">
+      <div class="place-photo">
+        <img alt="" decoding="async">
+        <span class="place-kind"></span>
+      </div>
+      <div class="place-content">
+        <h3></h3>
+        <p class="place-description"></p>
+        <div class="card-links">
+          <a class="map-link" target="_blank" rel="noopener noreferrer">
+            지도에서 보기 <span aria-hidden="true">↗</span>
+          </a>
+          <a class="source-link" target="_blank" rel="noopener noreferrer">출처</a>
+        </div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
