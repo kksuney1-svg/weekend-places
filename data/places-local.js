@@ -4,6 +4,7 @@ const localPlaces = {
     "서울",
     "부산",
     "강릉",
+    "인천",
     "제주"
   ],
   "places": [
@@ -132,6 +133,48 @@ const localPlaces = {
       "desc": "폭포와 기암을 따라 걷는 오대산 계곡",
       "kind": "계곡",
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110805"
+    },
+    {
+      "region": "인천",
+      "name": "소래포구",
+      "desc": "어선과 어시장이 어우러진 바닷가 포구",
+      "kind": "포구",
+      "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122814501472898"
+    },
+    {
+      "region": "인천",
+      "name": "소래습지생태공원",
+      "desc": "옛 염전과 갈대밭 사이에 풍차가 있는 공원",
+      "kind": "공원",
+      "source": "https://www.incheon.go.kr/park/park010301"
+    },
+    {
+      "region": "인천",
+      "name": "인천대공원",
+      "desc": "호수 둘레를 따라 산책하기 좋은 공원",
+      "kind": "공원",
+      "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122414454869611&pgListMode=S"
+    },
+    {
+      "region": "인천",
+      "name": "소래역사관",
+      "desc": "소래포구와 수인선의 역사를 담은 박물관",
+      "kind": "박물관",
+      "source": "https://www.namdongcf.or.kr/user/contents.php?sq=70"
+    },
+    {
+      "region": "인천",
+      "name": "장수동 은행나무",
+      "desc": "오랜 세월 장수동을 지켜 온 은행나무",
+      "kind": "자연유산",
+      "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122415592684066"
+    },
+    {
+      "region": "인천",
+      "name": "늘솔길공원 양떼목장",
+      "desc": "늘솔길공원 안에서 양을 만나는 도심 목장",
+      "kind": "목장",
+      "source": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD21112609133746092"
     }
   ]
 };
